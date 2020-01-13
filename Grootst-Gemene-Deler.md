@@ -210,7 +210,7 @@ Deze aspecten hebben we geevalueerd aan de hand van de volgende doelrepresentati
     * Geometry Collection **✔**
     * Bounding Box **<span style="color: #c0392b;">Bounding Box is niet ondersteund</span>**
     * Circle: Circle is niet ondersteund
-    * PolyhedralSurface **<span style="color: #c0392b;>PolyhedralSurface is niet ondersteund</color>**
+    * PolyhedralSurface **<span style="color: #c0392b;">PolyhedralSurface is niet ondersteund</color>**
     * TIN (TriangulatedSurface) **<span style="color: #c0392b;">TIN is niet ondersteund</span>**
   * Scalaire typen
     * Numeriek
