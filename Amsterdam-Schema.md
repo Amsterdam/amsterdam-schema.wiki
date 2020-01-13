@@ -6,6 +6,8 @@ In dit document omschrijven we welke informatie in het JSON schema opgeslagen ka
 
 Het is voor nu belangrijk om mee te nemen dat de definities Eenheden, Autorisatie en Provenance nog niet via het Meta Schema beperkt/enforced aangezien dit gebruikt maakt van de JSON Vocabularies standaard die pas enkele maanden beschikbaar is en nog niet geimplementeerd is in de door ons gebruikte software.
 
+Met de [Amsterdam Schema Editor](https://amsterdam.github.io/schema-editor/) kun je via een webinterface met een formulier eenvoudig een nieuw Amsterdam Schema maken of een bestaande aanpassen.
+
 ## Catalogus (dataset)
 
 Op het dataset niveau is het mogelijk om een aantal properties mee te geven t.b.v. het definieren van de gegevens voor o.a. de DCAT catalogus. De volgende velden zijn reeds gedefinieerd:
