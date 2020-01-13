@@ -76,7 +76,7 @@ De verschillende ondersteunde data types worden allemaal gemodelleerd als concre
         * Te modelleren als string met [`date-time` format](https://json-schema.org/understanding-json-schema/reference/string.html#dates-and-times). <br /> Precisie boven de microseconde wordt afgekapt. <br /> Bij voorkeur wordt gewerkt met een opgegeven tijdszone. Wanneer er geen tijdszone wordt opgegeven levert dit een data-kwaliteit waarschuwing op. <br /> `{"type":"string", "format": "date-time"}` ⇒ `"2020-02-20T12:00:00+01:00"`, `"2020-02-20T12:00:00.000000+01:00"` of `"2020-02-20T12:00:00"`
         * Te modelleren als string met `date-time` format. <br /> Precisie boven de microseconde wordt afgekapt. <br /> De tijdszone kan weggelaten wanneer deze in de metadata van het veld opgenomen is. <br /> `{"type":"string", "format": "date"}`
       * interval (maanden, dagen en milliseconden)
-        * Te modelleren als string met een format volgens het [reguliere expressie](https://en.wikipedia.org/wiki/ISO_8601#Durations|ISO8601 Durations formaat]]. <br /> Eventueel te valideren via een complexe [[https://regex101.com/r/RltxfI/1). <br /> @Bert Spaan zal kijken of we deze beter kunnen vertalen naar JSON schema.
+        * Te modelleren als string met een format volgens het [ISO8601 Durations formaat](https://en.wikipedia.org/wiki/ISO_8601#Durations). <br /> Eventueel te valideren via een complexe [[reguliere expressie](https://regex101.com/r/RltxfI/1).
   * Geometrie (Point, Polygoon, Line String, Multi Point, Multi LineString, Multi Polygon)
     * Gemodelleerd als GeoJson Schema's Geometry type <br /> `"$ref": "https://geojson.org/schema/Geometry.json"` of in context: <br /> `      "geometry": {
         "$ref": "https://geojson.org/schema/Geometry.json",
