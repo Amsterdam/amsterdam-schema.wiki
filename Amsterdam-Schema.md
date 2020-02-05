@@ -109,9 +109,9 @@ Wij dwingen geen referentiele integriteit af tussen datasets dus het kan zijn da
 
 Om dit te kunnen koppelen wordt een veld geannoteerd met een relatie omschrijving. Dit kan gebeuren op een string of integer identifier veld; maar ook op een array van identifiers voor many-to-* relaties
 
-Deze definitie is nog niet definitief maar we denken aan een structuur als:
+Relaties worden gedefinieerd op basis van een URI/URN naar de relevante tabel in een dataset.
 
-`"relation": { "schema": "https://schemas.data.amsterdam.nl/bag#pand" }`
+`"relation": "bag:pand"`
 
 Het is belangrijk om op te merken dat dit __geen__ versie van het schema definieert aangezien de koppeling niet zou moeten veranderen n.a.v. schema wijzigingen (elke dataset heeft altijd één unieke identifier waar aan gekoppeld wordt.)
 
