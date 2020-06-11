@@ -2,5 +2,5 @@
 
 _The documentation in this Wiki is copied from Amsterdam's internal wiki, and is only available in Dutch._
 
-- [Amsterdam Schema](Amsterdam-Schema)
+- [Amsterdam Schema Specification](Amsterdam-Schema-Specification)
 - [Grootst Gemene Deler](Grootst-Gemene-Deler)
