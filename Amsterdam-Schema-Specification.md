@@ -1,12 +1,10 @@
-# Amsterdam Schema
+# Amsterdam Schema Specificatie
 
 Het Amsterdam Schema is een standaard voor JSON Schema's (ondersteund door het [Amsterdam Meta Schema](https://github.com/Amsterdam/amsterdam-schema)) welke gebruikt kan worden om datasets in detail op machine readable formaat te kunnen omschrijven zodat deze generiek verwerkt en ontsloten kunnen worden.
 
 In dit document omschrijven we welke informatie in het JSON schema opgeslagen kan worden. Ter referentie kunnen  eerste versies van Amsterdam Schemas kunnen [gevonden worden op GitHub](https://github.com/Amsterdam/schemas/).
 
-Het is voor nu belangrijk om mee te nemen dat de definities Eenheden, Autorisatie en Provenance nog niet via het Meta Schema beperkt/enforced aangezien dit gebruikt maakt van de JSON Vocabularies standaard die pas enkele maanden beschikbaar is en nog niet geimplementeerd is in de door ons gebruikte software.
-
-Met de [Amsterdam Schema Editor](https://amsterdam.github.io/schema-editor/) kun je via een webinterface met een formulier eenvoudig een nieuw Amsterdam Schema maken of een bestaande aanpassen.
+Het is voor nu belangrijk om mee te nemen dat de definities Eenheden, Autorisatie en Provenance nog niet via het Meta Schema beperkt/enforced aangezien dit gebruikt maakt van de JSON Vocabularies standaard die nog onvoldoende ondersteund wordt door bestaande tooling.
 
 ## Catalogus (dataset)
 
@@ -31,9 +29,10 @@ Het is de intentie alle relevante DCAT velden te kunnen modelleren dus wanneer e
 
 ## Omschrijving (dataset, tabel, veld)
 
-Op elk niveau kan een semantische omschrijving toegevoegd worden d.m.v. de `description` property.
+Op elk niveau kan een semantische omschrijving toegevoegd worden d.m.v. de `title` en `description` property.
 
-`"description": "Lengte van een verharding"`
+`"title": "Lengte",
+"description": "Lengte van een verharding"`
 
 Het veld-niveau is in dit kader het belangrijkste, al voegt dit waarde toe op elk niveau. De omschrijving van het veld niveau is namelijk wat gezien kan laten worden als veld-omschrijving op bijvoorbeeld het Data Portaal.
 
@@ -101,19 +100,29 @@ De verschillende ondersteunde data types worden allemaal gemodelleerd als concre
 
 ## Relatering (veld)
 
-Gegevens zijn vaak te relateren aan andere informatie onder beheer van Data Services. Zo kan een afvalcontainer gekoppeld worden aan een lokatie; maar kan een lokatie ook weer gekoppeld worden aan bijv. een wijk of ander BAG gebied.
+Gegevens zijn vaak te relateren aan andere informatie. Zo kan een afvalcontainer gekoppeld worden aan een lokatie; maar kan een lokatie ook weer gekoppeld worden aan bijv. een wijk of buurt of ander gebied.
 
 Deze relatering gebeurt altijd op basis van een veld dat de identifier van de andere resource bevat (vergelijkbaar met een foreign key in SQL parlance.)
 
 Wij dwingen geen referentiele integriteit af tussen datasets dus het kan zijn dat relaties naar niet (meer) bestaande entiteiten verwijzen.
 
-Om dit te kunnen koppelen wordt een veld geannoteerd met een relatie omschrijving. Dit kan gebeuren op een string of integer identifier veld; maar ook op een array van identifiers voor many-to-* relaties
+Om dit te kunnen koppelen wordt een veld geannoteerd met een relatie omschrijving. Dit kan gebeuren op een string of integer identifier veld; maar ook op een array van identifiers voor many-to-many N:M relaties
 
 Relaties worden gedefinieerd op basis van een URI/URN naar de relevante tabel in een dataset.
 
 `"relation": "bag:pand"`
 
 Het is belangrijk om op te merken dat dit __geen__ versie van het schema definieert aangezien de koppeling niet zou moeten veranderen n.a.v. schema wijzigingen (elke dataset heeft altijd één unieke identifier waar aan gekoppeld wordt.)
+
+Indien het gewenst is om een inverse relatie op te nemen de weergave van de resource kan dit als volgt weergegeven worden:
+`"additionalRelations": {
+  "nummeraanduiding": { 
+    "format": "embedded", 
+    "table": "verblijfsobject",
+    "field": "nummeraanduiding"
+  }
+}`
+
 
 ## Eenheden (veld)
 
