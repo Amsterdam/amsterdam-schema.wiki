@@ -150,7 +150,7 @@ Custom unit systemen zullen echter conversie bemoeilijken en worden derhalve afg
 
 Autorisatie kan gedefinieerd worden op dataset-, tabel- en veld-niveau.
 
-Er zijn drie bestaande rol-aliassen gedefinieerd: `publiek`, `medewerker` en `mederwerker-plus`. Deze zullen in de toekomst overgaan op Active Directory groepen zodra mogelijk.
+Er zijn drie bestaande rol-aliassen gedefinieerd: `publiek`, `medewerker` en `medewerker-plus`. Deze zullen in de toekomst overgaan op Active Directory groepen zodra mogelijk.
 
 Op elk niveau kan aangegeven worden wat het hoogste niveau is dat toegang dient te hebben tot alle data op dat niveau en onderliggende niveau's.
 
