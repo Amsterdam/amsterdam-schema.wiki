@@ -175,7 +175,7 @@ In beperkte vorm kan provenance ook gebruikt worden om automatisch verwerking va
 
 Provenance is beschikbaar op zowel dataset-, tabel- als veld-niveau. Het is een vrij veld maar door een object met 'type' te specificeren kunnen specifieke machine readable profielen geactiveerd worden t.b.v. automatische bronverwerking
 
-## Vrije invoer
+### Vrije invoer
 
 Dataset: `"provenance": "Deze dataset wordt handmatig verwerkt door ..."`
 
@@ -183,7 +183,7 @@ Tabel: `"provenance": "Deze tabel is gebaseerd op een CSV bestand aangeleverd do
 
 Veld: `"provenance": "Ontbrekende IDs zijn m.b.v TextEdit vervangen door UUID hashes van de naam in UTF-8."`
 
-## Postgres
+### Postgres
 
 Dataset: `"provenance": { "type": "postgres", "schema": "ruimte" }`
 
@@ -191,10 +191,24 @@ Tabel: `"provenance": { "table": "verhardingen" }`
 
 Veld: `"provenance": { "field": "lengte_m", "type": "NUMERIC(10,2)"}`
 
-## Shapefile
+### Shapefile
 
 Dataset: `"provenance": { "type": "shapefile"}`
 
 Tabel: `"provenance": { "file": "asbestdaken_daken.zip" }`
 
 Veld: `"provenance": { "field": "perceel_id"}`
+
+## Naamgeving
+
+Voor de naamgeving van de velden wordt de camelCase notatie gebruikt. Op implementatie-niveau (bijv. Postgres) wordt
+dit omgezet in snake_case notatie als de meest natuurlijke manier van noteren.
+
+Gebruik duidelijke en begrijpelijke namen voor zowel datasets, tabellen als velden. Het gaat hierbij tenslotte om het beschikbaar
+stellen van data in de vorm van een publieke API die afnemers liefst zonder al te veel extra uitleg moeten kunnen gebruiken.
+
+Een paar vuistregels:
+
+* gebruik geen ALL_UPPERCASE namen
+* gebruik volledige namen (geen afbrekingen en afkortingen)
+
