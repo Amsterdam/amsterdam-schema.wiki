@@ -209,6 +209,7 @@ stellen van data in de vorm van een publieke API die afnemers liefst zonder al t
 
 Een paar vuistregels:
 
+* gebruik camelCase namen
 * gebruik geen ALL_UPPERCASE namen
 * gebruik volledige namen (geen afbrekingen en afkortingen)
 
