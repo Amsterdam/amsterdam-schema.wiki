@@ -34,7 +34,7 @@ Op elk niveau kan een semantische omschrijving toegevoegd worden d.m.v. de `titl
 `"title": "Lengte",
 "description": "Lengte van een verharding"`
 
-Het veld-niveau is in dit kader het belangrijkste, al voegt dit waarde toe op elk niveau. De omschrijving van het veld niveau is namelijk wat gezien kan laten worden als veld-omschrijving op bijvoorbeeld het Data Portaal.
+Het veld-niveau is in dit kader het belangrijkste, al voegt dit waarde toe op elk niveau. De omschrijving van het veld niveau is namelijk wat gezien kan worden als veld-omschrijving op bijvoorbeeld het Data Portaal.
 
 ## Data Types (veld)
 
