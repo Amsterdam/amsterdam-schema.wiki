@@ -212,4 +212,5 @@ Een paar vuistregels:
 * gebruik camelCase namen
 * gebruik geen ALL_UPPERCASE namen
 * gebruik volledige namen (geen afbrekingen en afkortingen)
+* herhaal de tabelnaam niet in de namen van de velden (dus *niet* container.containerNummmer, maar container.nummer)
 
