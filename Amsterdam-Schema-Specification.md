@@ -112,16 +112,46 @@ Relaties worden gedefinieerd op basis van een URI/URN naar de relevante tabel in
 
 `"relation": "bag:pand"`
 
+Voor een enkelvoudige relatie zou dit er als volgt uit zien:
+
+`"hoortBijMeetbout": { "type": "string", "relation": "meetbouten:meetbouten" }`
+
+en voor een meervoudige relatie als:
+
+    "refereertAanReferentiepunten": {
+      "type": "array",
+      "relation": "meetbouten:referentiepunten",
+      "items": {
+        "type": "string"
+      }
+    }
+
+Temporele referenties worden gedefinieerd als een verwijzing naar zowel de resource identifier als de temporele identifier; bijvoorbeeld:
+
+    "ligtInWijk": { 
+      "type": "object", 
+      "relation": "gebieden:wijken",
+      "properties": {
+        "identifier": {
+          "type": "string"
+        },
+        "volgnummer": {
+          "type": "string"
+        }
+      }
+    }
+
 Het is belangrijk om op te merken dat dit __geen__ versie van het schema definieert aangezien de koppeling niet zou moeten veranderen n.a.v. schema wijzigingen (elke dataset heeft altijd één unieke identifier waar aan gekoppeld wordt.)
 
 Indien het gewenst is om een inverse relatie op te nemen de weergave van de resource kan dit als volgt weergegeven worden:
-`"additionalRelations": {
-  "nummeraanduiding": { 
-    "format": "embedded", 
-    "table": "verblijfsobject",
-    "field": "nummeraanduiding"
-  }
-}`
+
+    "additionalRelations": {
+      "nummeraanduiding": { 
+        "format": "embedded", 
+        "table": "verblijfsobject",
+        "field": "nummeraanduiding"
+      }
+    }
 
 
 ## Eenheden (veld)
