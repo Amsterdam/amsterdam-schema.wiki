@@ -154,6 +154,10 @@ Wat nog ter discussie staat:
 
 Deze aspecten hebben we geevalueerd aan de hand van de volgende doelrepresentaties:
 
+### RDF
+
+Gezien de aard van RDF grafen zijn alle representaties per definitie te representeren. Hier zal de complexiteit vooral liggen in het technisch afdwingen van de subset van representaties (document als modelleringsbasis en beperkte logische types.)
+
 ### Postgres/GIS
 
   * Modelleringsbasis <br /> Postgres werkt exclusief op basis van row/regel als kernelement voor data modellering. <br /> Werken met documenten (schemaloos en arbitrair genest) is mogelijk via hulpmiddelen maar niet idiomatisch. <br /> <span style="color: chocolate;">__Data opslaan op het niveau van (graaf-)relaties is effectief niet mogelijk wegens performance problematiek.__</span>
