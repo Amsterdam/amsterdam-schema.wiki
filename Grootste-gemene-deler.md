@@ -1,6 +1,6 @@
-# Grootst Gemene Deler
+# Grootste gemene deler
 
-Gezien we dezelfde databronnen zo divers mogelijk wensen te ontsluiten is het van groot belang om de meest gepaste grootst gemene deler van onze data te bepalen.
+Gezien we dezelfde databronnen zo divers mogelijk wensen te ontsluiten is het van groot belang om de meest gepaste grootste gemene deler van onze data te bepalen.
 
 Ten behoeve daarvan hebben we de volgende doelrepresentaties geevalueerd op de volgende criteria:
 
@@ -247,7 +247,7 @@ MapServer biedt ook de mogelijkheid om metadata behorende bij een punt te ontslu
 
 Dit betekent dat het zonder toevoegingen een zeer beperkend formaat zou zijn. Dit hoeft verder niet problematisch te zijn aangezien de GetFeatureInfo resultaten ook als optioneel gezien zouden kunnen worden en/of per dataset/maplaag in custom templates meegeleverd kan worden. Dit dient echter wel besproken te worden met eventuele klanten.
 
-De onderstaande analyse gaat uit van een poging tot automatische ontsluiting van alle gegevens. Beperkingen zijn niet als rood gemarkeerd aangezien deze te vergaand zijn om ook onze Grootst Gemene Deler te laten sturen.
+De onderstaande analyse gaat uit van een poging tot automatische ontsluiting van alle gegevens. Beperkingen zijn niet als rood gemarkeerd aangezien deze te vergaand zijn om ook onze grootste gemene deler te laten sturen.
 
   * **Modelleringsbasis**: Volgt Postgres modellering
   * **Unique Identifier**: Kan deze weergeven.
@@ -320,7 +320,7 @@ Structs zouden ook in CSV weergegeven kunnen worden door de nesting hierarchie p
 
 Arrays en maps kunnen kunnen niet op een kolomstructuur gemapt worden dus zullen deze altijd als text representatie opgenomen worden.
 
-Derhalve oefent CSV geen invloed uit op de grootst gemene deler.
+Derhalve oefent CSV geen invloed uit op de grootste gemene deler.
 
 ### Avro
 
